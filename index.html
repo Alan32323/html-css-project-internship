@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First HTML Page</title>
+    <!-- Google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
+    
+    <style>
+        h2{text-decoration: underline;color:blue}
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> <h1 style="color:red"> My Resume-Alan Shaju C</h1></header>
+    <!-- Navigation links -->
+    <nav> 
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="resume-grid">
+        <article>
+            <section id="home" >
+                <h2>About me</h2>
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laborum ea, quam molestias, dolore eum ullam esse magnam accusantium provident explicabo illum quibusdam minima in similique laboriosam consectetur cum. Atque, iste.
+                </p>
+
+            </section>
+            <section id="projects" class="card">
+
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project">Smart Fire Alarm System</div>
+
+        <div class="project">Emotion Detection Chatbot</div>
+
+        <div class="project">Waste Segregation System</div>
+
+    </div>
+
+</section>
+            <section id="skills">
+                <h2>Skills</h2>
+                <div>
+                    <figure>
+                        <img src="images/html.png" alt="HTML 5 logo" height="100" width="100">
+                        
+                        <figcaption>HTML 5 Logo</figcaption>
+                    </figure>
+                </div>
+
+                <div>
+                    <figure>
+                        <img src="images/css.png" alt="CSS logo" height="100" width="100">
+                        
+                        <figcaption>CSS Logo</figcaption>
+                    </figure>
+                </div>
+
+                <div>
+                    <figure>
+                        <img src="images/js.png" alt="JS logo" height="100" width="100">
+                        
+                        <figcaption>JS Logo</figcaption>
+                    </figure>
+                </div>
+
+            </section>
+        </article>
+        <!-- Contact Form -->
+         <article id="contact" class="card">
+            <h2>Contact Us</h2>
+            <form>
+                <div class="form-section">
+                    <label for="name">Name</label>
+                    <input type="text" name="name" id="name">
+
+                </div>
+                <div class="form-section">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="abc@123.com" required>
+                    
+
+                </div>
+               <div class="form-section">
+                    <label for="number">Phone</label>
+                    <input type="number" name="number" id="number" required>
+                    
+
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+
+         </article>
+    </main>
+</body>
+</html>
